@@ -1,6 +1,6 @@
 # Cybersecurity Portfolio
 
-Welcome to my cybersecurity portfolio! This repository documents my hands-on projects, technical learning, and practical experience in cybersecurity.
+Welcome to my cybersecurity portfolio. This repository documents my hands-on projects, technical learning, and practical experience in cybersecurity.
 
 I am a recent Virginia Tech graduate with a B.S. in Cybersecurity Management and Analytics. I am building practical skills in security operations, network security, threat analysis, and system administration through hands-on labs and projects.
 
@@ -29,15 +29,7 @@ Performed network discovery and port scanning on my home network using Nmap. Inv
 
 **Technologies:** Nmap, Kali Linux, Linux, TCP/IP
 
-### 3. [AI-Driven Threat Simulation & SOC Analysis](./ai-driven-threat-simulation-soc-analysis/README.md)
-Developed a simulated security event dataset and analyzed system activity to identify suspicious behavior and potential indicators of compromise.
 
-**Technologies:** Python, AI-assisted data generation, CSV analysis, cybersecurity analytics
-
-### 4. [Python Optimization Application](./python-optimization-application/README.md)
-Contributed to a Python-based application that uses optimization techniques to assign employees to projects while minimizing costs and satisfying constraints.
-
-**Technologies:** Python, PuLP, PyQt6, Qt Designer, Matplotlib
 
 ## Career Interests
 
